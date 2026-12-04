@@ -7,6 +7,7 @@ Ce dépôt rassemble les agents IA développés pour les chefs de projet IPM. Ch
 | Agent | Usage | Harness |
 |---|---|---|
 | [agent-recette](agent-recette/) | Recette fonctionnelle d'un ticket Jira dans l'onglet de pré-production (Chrome, Edge ou Firefox). Rédige un compte rendu par cas de test, à lire dans le harness, sans rien publier sur Jira. | OpenCode, Claude Code |
+| [agent-ticket](agent-ticket/) | Rédaction de tickets Jira (story, bug, tâche, spécification) dans le style de vos tickets d'exemple, à partir de la documentation produit et des maquettes Figma. Pose ses questions avec une recommandation avant d'écrire, n'invente rien et ne crée le ticket qu'après votre accord. | OpenCode, Claude Code |
 
 ## Télécharger
 
